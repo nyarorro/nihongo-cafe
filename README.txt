@@ -1,2 +1,3 @@
-V4.1 校订版
-保留 541 道题（含模板），下架 742 道旧题。60条文法。旧成绩保留，已下架错题归档，旧成绩仅供参考。上传 index.html 与 sw.js，更新前请备份。未经过母语教师逐题审核或真机测试；非官方考试题库，无听力。
+V4.2 preview / incremental upgrade
+Upload index.html and sw.js after backing up.
+16 original supplemental items: 5 listening, 5 culture, 6 reading. No teacher review, no full 85-item mock. TTS requires Japanese voice. Difficulty labels provisional. Existing 50-item written practice retained. Official reference https://www.j-cert.org/gnk-fee.html ; 2024 supplied scans pp.4–46.
